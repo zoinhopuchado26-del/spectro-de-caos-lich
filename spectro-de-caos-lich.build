@@ -1,0 +1,503 @@
+{
+  "author": "Build Assistant",
+  "link": "",
+  "ascendancy": "Witch3",
+  "inventory_slots": [
+    {
+      "additional_text": "Rattling Sceptre\n1. % Spirit\n2. % Minion Damage\n3. +Level Minion Skills",
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Focus (off-hand)\n1. % Energy Shield\n2. +Level Minion Skills\n3. Resistances",
+      "inventory_id": "Weapon2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Energy Shield base\n1. % increased ES\n2. +Max ES\n3. Resistances",
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Energy Shield base\n1. % increased ES\n2. +Max ES\n3. Resistances",
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Energy Shield base\n1. % increased ES\n2. Resistances\n3. Attributes",
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Energy Shield base\n1. % increased Movement Speed\n2. % increased ES\n3. Resistances",
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Amuleto\n1. +Level Minion Skills\n2. % Spirit\n3. % Minion Damage",
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        8,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Anel\n1. Resistances\n2. Attributes\n3. % Minion Damage",
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Anel\n1. Resistances\n2. Attributes\n3. % Minion Damage",
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    },
+    {
+      "additional_text": "Cinto\n1. Resistances\n2. % increased ES\n3. Life",
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0
+    }
+  ],
+  "name": "Spectro de Caos - Lich (0.5)",
+  "passives": [
+    {
+      "id": "energy_shield15"
+    },
+    {
+      "id": "spells18"
+    },
+    {
+      "id": "intelligence21"
+    },
+    {
+      "id": "intelligence11"
+    },
+    {
+      "id": "intelligence20"
+    },
+    {
+      "id": "intelligence12"
+    },
+    {
+      "id": "intelligence19"
+    },
+    {
+      "id": "intelligence13"
+    },
+    {
+      "id": "intelligence18"
+    },
+    {
+      "id": "intelligence26"
+    },
+    {
+      "id": "intelligence17"
+    },
+    {
+      "id": "attributes2"
+    },
+    {
+      "id": "intelligence84"
+    },
+    {
+      "id": "intelligence16"
+    },
+    {
+      "id": "intelligence27"
+    },
+    {
+      "id": "chaos13"
+    },
+    {
+      "id": "strength95"
+    },
+    {
+      "id": "intelligence86"
+    },
+    {
+      "id": "intelligence6"
+    },
+    {
+      "id": "intelligence37"
+    },
+    {
+      "id": "chaos14"
+    },
+    {
+      "id": "intelligence29"
+    },
+    {
+      "id": "minion_defence20"
+    },
+    {
+      "id": "attributes21"
+    },
+    {
+      "id": "intelligence38"
+    },
+    {
+      "id": "chaos15"
+    },
+    {
+      "id": "templar_druid_notable2"
+    },
+    {
+      "id": "intelligence32"
+    },
+    {
+      "id": "jewel_slot1972"
+    },
+    {
+      "id": "intelligence2"
+    },
+    {
+      "id": "chaos17"
+    },
+    {
+      "id": "mana1"
+    },
+    {
+      "id": "intelligence33_"
+    },
+    {
+      "id": "intelligence46"
+    },
+    {
+      "id": "intelligence57"
+    },
+    {
+      "id": "intelligence49"
+    },
+    {
+      "id": "energy_shield42__"
+    },
+    {
+      "id": "minion_offence18"
+    },
+    {
+      "id": "chaos34__"
+    },
+    {
+      "id": "mana2"
+    },
+    {
+      "id": "minion_offence1"
+    },
+    {
+      "id": "intelligence47"
+    },
+    {
+      "id": "intelligence56"
+    },
+    {
+      "id": "attributes14"
+    },
+    {
+      "id": "energy_shield43"
+    },
+    {
+      "id": "minion_offence19"
+    },
+    {
+      "id": "minion_offence17"
+    },
+    {
+      "id": "mastery_caster_6358"
+    },
+    {
+      "id": "minion_offence4"
+    },
+    {
+      "id": "minion_offence13"
+    },
+    {
+      "id": "minion_defence31"
+    },
+    {
+      "id": "minion_reservation1"
+    },
+    {
+      "id": "attributes78"
+    },
+    {
+      "id": "chaos3"
+    },
+    {
+      "id": "intelligence45"
+    },
+    {
+      "id": "attributes13"
+    },
+    {
+      "id": "energy_shield38"
+    },
+    {
+      "id": "minion_defence21"
+    },
+    {
+      "id": "minion_offence39"
+    },
+    {
+      "id": "energy_shield_and_armour14"
+    },
+    {
+      "id": "minion_defence33"
+    },
+    {
+      "id": "minion_reservation5"
+    },
+    {
+      "id": "attributes62"
+    },
+    {
+      "id": "energy_shield29"
+    },
+    {
+      "id": "chaos16"
+    },
+    {
+      "id": "minion_offence35"
+    },
+    {
+      "id": "jewel_slot1969"
+    },
+    {
+      "id": "mastery_minionoffence186"
+    },
+    {
+      "id": "minion_defence35"
+    },
+    {
+      "id": "minion_reservation4"
+    },
+    {
+      "id": "minion_reservation11"
+    },
+    {
+      "id": "energy_shield39"
+    },
+    {
+      "id": "chaos18_"
+    },
+    {
+      "id": "minion_offence16"
+    },
+    {
+      "id": "minion_offence34"
+    },
+    {
+      "id": "intelligence41__"
+    },
+    {
+      "id": "minion_offence40"
+    },
+    {
+      "id": "minion_reservation14"
+    },
+    {
+      "id": "chaos36"
+    },
+    {
+      "id": "minion_reservation6"
+    },
+    {
+      "id": "minion_reservation7_"
+    },
+    {
+      "id": "minion_reservation2___"
+    },
+    {
+      "id": "minion_reservation10"
+    },
+    {
+      "id": "AscendancyWitch3Start_"
+    },
+    {
+      "id": "AscendancyWitch3Small2"
+    },
+    {
+      "id": "AscendancyWitch3Small4"
+    },
+    {
+      "id": "AscendancyWitch3Notable2"
+    },
+    {
+      "id": "AscendancyWitch3Notable3"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemBindSpectre",
+      "level_interval": [
+        26,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy",
+          "level_interval": [
+            1,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemMuster",
+          "level_interval": [
+            1,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            1,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+          "level_interval": [
+            1,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemWitheringTouch",
+          "level_interval": [
+            1,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSummonSpectre",
+      "level_interval": [
+        26,
+        100
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+      "level_interval": [
+        1,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemZenith",
+          "level_interval": [
+            1,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+          "level_interval": [
+            1,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemContagion",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+      "level_interval": [
+        9,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SkillGemDespair",
+          "level_interval": [
+            9,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPainOffering",
+      "level_interval": [
+        5,
+        100
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
+      "level_interval": [
+        9,
+        100
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+      "level_interval": [
+        4,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarity",
+          "level_interval": [
+            1,
+            100
+          ]
+        }
+      ]
+    }
+  ]
+}
